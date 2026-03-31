@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Pac-Noel</string>
+    <string name="monBouton">Button</string>
+    <string name="monbouton">Button</string>
+    <string name="up">↑</string>
+    <string name="right">→</string>
+    <string name="left">←</string>
+    <string name="down">↓</string>
+    <string name="butdown">DOWN</string>
+    <string name="butleft">LEFT</string>
+    <string name="butright">RIGHT</string>
+    <string name="butup">UP</string>
+</resources>
